@@ -1,0 +1,9 @@
+node_modules/
+frontend/node_modules/
+Biblioteca/node_modules/
+.env
+frontend/.env
+Biblioteca/.env
+dist/
+build/
+.DS_Store
